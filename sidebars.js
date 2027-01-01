@@ -16,14 +16,14 @@ const sidebars = {
         slug: '/samples',
       },
       items: [
-        'samples/enterprise-docs.md',
-        'samples/developer-and-cli.md',
-        'samples/user-and-hardware-guides.md',
-        'samples/road-sign-classification-sop.md',
-        'samples/uber-ontology-proposal.md',
-        'samples/legoport-sop.md',
-        'samples/detection-truth-sop.md',
-        'samples/duo-mobile-quick-start.md'
+        'samples/enterprise-docs',
+        'samples/developer-and-cli',
+        'samples/user-and-hardware-guides',
+        'samples/road-sign-classification-sop',
+        'samples/uber-ontology-proposal',
+        'samples/legoport-sop',
+        'samples/detection-truth-sop',
+        'samples/duo-mobile-quick-start'
       ],
     },
   ],
